@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Institute IoT Demo</string>
+    <string name="map_fragment">Map Fragment</string>
+    <string name="notifications">Notifications</string>
+    <string name="attendance">Attendance</string>
+    <string name="sos_alerts">SOS Alerts</string>
+    <string name="send_message">Send Message</string>
+</resources>

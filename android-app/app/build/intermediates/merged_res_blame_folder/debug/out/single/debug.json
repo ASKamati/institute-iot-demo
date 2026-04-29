@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.institute.app-pngs-40:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable_bg_input.xml.flat",
+        "source": "com.institute.app-main-46:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.institute.app-main-46:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_fragment_teacher_dashboard.xml.flat",
+        "source": "com.institute.app-main-46:/layout/fragment_teacher_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable_card_background.xml.flat",
+        "source": "com.institute.app-main-46:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.institute.app-main-46:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_item_notification.xml.flat",
+        "source": "com.institute.app-main-46:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_fragment_parent_dashboard.xml.flat",
+        "source": "com.institute.app-main-46:/layout/fragment_parent_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.institute.app-main-46:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/menu_top_menu.xml.flat",
+        "source": "com.institute.app-main-46:/menu/top_menu.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_activity_login.xml.flat",
+        "source": "com.institute.app-main-46:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_fragment_attendance.xml.flat",
+        "source": "com.institute.app-main-46:/layout/fragment_attendance.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_fragment_notifications.xml.flat",
+        "source": "com.institute.app-main-46:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_activity_main.xml.flat",
+        "source": "com.institute.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable_bg_gold_button.xml.flat",
+        "source": "com.institute.app-main-46:/drawable/bg_gold_button.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.institute.app-main-46:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_fragment_admin_dashboard.xml.flat",
+        "source": "com.institute.app-main-46:/layout/fragment_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/xml_backup_rules.xml.flat",
+        "source": "com.institute.app-main-46:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/layout_item_student.xml.flat",
+        "source": "com.institute.app-main-46:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/drawable_bg_navy_card.xml.flat",
+        "source": "com.institute.app-main-46:/drawable/bg_navy_card.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/xml_data_extraction_rules.xml.flat",
+        "source": "com.institute.app-main-46:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.institute.app-merged_res-44:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.institute.app-main-46:/mipmap-mdpi/ic_launcher.webp"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/item_student.xml",
+        "source": "com.institute.app-main-46:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/activity_login.xml",
+        "source": "com.institute.app-main-46:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/item_notification.xml",
+        "source": "com.institute.app-main-46:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/fragment_parent_dashboard.xml",
+        "source": "com.institute.app-main-46:/layout/fragment_parent_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/fragment_teacher_dashboard.xml",
+        "source": "com.institute.app-main-46:/layout/fragment_teacher_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/fragment_notifications.xml",
+        "source": "com.institute.app-main-46:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/activity_main.xml",
+        "source": "com.institute.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/fragment_admin_dashboard.xml",
+        "source": "com.institute.app-main-46:/layout/fragment_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.institute.app-mergeDebugResources-43:/layout/fragment_attendance.xml",
+        "source": "com.institute.app-main-46:/layout/fragment_attendance.xml"
+    }
+]

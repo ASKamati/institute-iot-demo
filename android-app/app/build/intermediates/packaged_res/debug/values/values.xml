@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="colorBackground">#F0F2F5</color>
+    <color name="colorDanger">#E74C3C</color>
+    <color name="colorInfo">#2980B9</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#0D1B2A</color>
+    <color name="colorOnSurface">#0D1B2A</color>
+    <color name="colorPrimary">#0D1B2A</color>
+    <color name="colorPrimaryVariant">#1B2E45</color>
+    <color name="colorSecondary">#F5A623</color>
+    <color name="colorSecondaryVariant">#E09000</color>
+    <color name="colorSuccess">#27AE60</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorWarning">#F5A623</color>
+    <color name="divider">#E0E4E8</color>
+    <color name="gold">#F5A623</color>
+    <color name="goldLight">#FDF3E0</color>
+    <color name="navyLight">#1B2E45</color>
+    <color name="textHint">#9BA8B5</color>
+    <color name="textOnDark">#FFFFFF</color>
+    <color name="textPrimary">#0D1B2A</color>
+    <color name="textSecondary">#5F6B7A</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Institute IoT Demo</string>
+    <string name="attendance">Attendance</string>
+    <string name="map_fragment">Map Fragment</string>
+    <string name="notifications">Notifications</string>
+    <string name="send_message">Send Message</string>
+    <string name="sos_alerts">SOS Alerts</string>
+    <style name="ActionBarSubtitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Subtitle">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="ActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="MyActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/colorPrimary</item>
+        <item name="titleTextStyle">@style/ActionBarTitle</item>
+        <item name="subtitleTextStyle">@style/ActionBarSubtitle</item>
+    </style>
+    <style name="MyActionBarTheme" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="colorControlNormal">@color/gold</item>
+    </style>
+    <style name="Theme.Institute" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+    </style>
+    <style name="Theme.Institute.ActionBar" parent="Theme.Institute">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="actionBarStyle">@style/MyActionBar</item>
+        <item name="actionBarTheme">@style/MyActionBarTheme</item>
+    </style>
+</resources>
